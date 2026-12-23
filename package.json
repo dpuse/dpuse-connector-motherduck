@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-connector-motherduck",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "private": false,
     "description": "Reads tables from MotherDuck cloud databases.",
     "license": "MIT",
