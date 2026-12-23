@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "version": "0.14.0",
+    "generatedAt": "2026-12-19T16:41:01.053Z",
+    "integration": "vite",
+    "sources": false,
+    "gzip": true,
+    "brotli": false
+  },
+  "resources": [
+    {
+      "kind": "sourcemap",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 0,
+      "parent": null
+    },
+    {
+      "kind": "chunk",
+      "name": "[unassigned]",
+      "type": "other",
+      "format": "other",
+      "uncompressed": 43,
+      "gzip": 51,
+      "brotli": 0,
+      "parent": "dist/dpuse-connector-motherduck.es.js"
+    },
+    {
+      "kind": "asset",
+      "name": "dist/dpuse-connector-motherduck.es.js",
+      "type": "script",
+      "uncompressed": 61,
+      "gzip": 81,
+      "brotli": 0
+    },
+    {
+      "kind": "filesystem",
+      "name": "src/index.ts",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 26
+    },
+    {
+      "kind": "chunk",
+      "name": "src/index.ts",
+      "type": "script",
+      "format": "esm",
+      "uncompressed": 18,
+      "gzip": 30,
+      "brotli": 0,
+      "parent": "dist/dpuse-connector-motherduck.es.js"
+    }
+  ],
+  "connections": [
+    {
+      "kind": "entrypoint",
+      "source": "dist/dpuse-connector-motherduck.es.js",
+      "target": "src/index.ts",
+      "original": null
+    }
+  ],
+  "dependencies": [],
+  "issues": [],
+  "sourcemaps": []
+}
